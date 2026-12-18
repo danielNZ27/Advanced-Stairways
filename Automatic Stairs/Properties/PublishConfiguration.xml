@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Publish>
+    <!-- Leave blank for the first upload. Use the assigned Paradox Mods ID for updates. -->
+    <ModId Value="" />
+    <DisplayName Value="Advanced Stairways" />
+    <ShortDescription Value="Draw walkable stairs and footbridges with the path tool. Drag either side to adjust the width, then customise the steps, handrails and supports." />
+    <LongDescription>
+Give pedestrians a shortcut up a hillside, connect a street to an elevated promenade, or build a footbridge over a busy road.
+
+**Advanced Stairways** adds **Stairs** to the Pathways menu in Cities: Skylines II. Draw a route just as you would a pedestrian path. Sloped sections become steps and level sections form landings or bridge decks. Connect both ends to your pedestrian network and citizens can use the route.
+
+## Build your first footbridge
+
+1. Open **Pathways** and select **Stairs**.
+2. Start at a sidewalk or pedestrian path. Raise the elevation and draw the first flight.
+3. Keep the same elevation as you draw across the road. Leave enough clearance for traffic below.
+4. Lower the elevation and connect the second flight to the path on the other side.
+
+## Make it fit
+
+Click a placed staircase with the normal cursor to open the editor. Drag the **L** or **R** handle to move just that edge, or widen both sides together. You can adjust the walking width from **2 to 8 metres** in half-metre steps.
+
+Try widening a station entrance on one side while keeping the other edge against a building. For a long bridge, choose a support design and set the spacing from **4 to 40 metres**, or place supports at the ends only.
+
+## Choose the details
+
+- Browse **160 finishes** with image previews. Pick separate finishes for the walking surface, handrails and supports.
+- Choose from **8 handrail options** and **6 support options**, including the choice to leave either off.
+- Use **Randomize** to try a new combination while keeping the width and position of your stairs.
+- Select **Revert** to undo the current edits or **Done** to keep them.
+
+## Connection tips
+
+Snap directly to a path or sidewalk for the cleanest join. If a landing or railing looks uneven after widening, select the staircase and click **Fix paths** to recalculate the connections.
+
+Tight turns, steep terrain and crowded junctions can still leave small visual gaps. If a join looks wrong, a screenshot showing both ends of the stairs, the selected width and the order you drew the paths will help me reproduce it.
+    </LongDescription>
+    <Thumbnail Value="Properties/Thumbnail.png" />
+    <Screenshot Value="Properties/Images/Snip1.png" />
+    <Screenshot Value="Properties/Images/Snip2.png" />
+    <Screenshot Value="Properties/Images/Snip3.png" />
+    <Tag Value="Code Mod" />
+    <ModVersion Value="1.0" />
+    <GameVersion Value="1.7.*" />
+    <ChangeLog>Initial release of Advanced Stairways. Draw walkable staircases and footbridges, resize them after placement, and customise their finishes, railings and supports.</ChangeLog>
+</Publish>
