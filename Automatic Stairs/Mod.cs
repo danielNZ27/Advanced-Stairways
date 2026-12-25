@@ -21,8 +21,8 @@ namespace Automatic_Stairs
         // The game allocates IMod with GetUninitializedObject, skipping instance initializers.
         private static readonly MemorySource English = new MemorySource(new Dictionary<string, string>
         {
-            [$"Assets.NAME[{AssetName}]"] = "Stairs",
-            [$"Assets.DESCRIPTION[{AssetName}]"] = "Draw a pedestrian staircase between paths or sidewalks. Custom concrete steps and handrails follow the route; level sections form landings."
+            [$"Assets.NAME[{AssetName}]"] = "Paths Enhanced",
+            [$"Assets.DESCRIPTION[{AssetName}]"] = "Draw pedestrian paths, stairs and overpasses. Choose Auto, Stairs or Overpass/Path for each section."
         });
 
         public void OnLoad(UpdateSystem updateSystem)
@@ -32,10 +32,10 @@ namespace Automatic_Stairs
             {
                 var folder = Path.Combine(Path.GetDirectoryName(asset.path), "Icons");
                 TextureFolder = Path.Combine(folder, "Finishes");
-                if (UIManager.defaultUISystem != null && File.Exists(Path.Combine(folder, "Stairs.svg")))
+                if (UIManager.defaultUISystem != null && File.Exists(Path.Combine(folder, "PathsEnhanced.png")))
                 {
                     UIManager.defaultUISystem.AddHostLocation(Host, folder, false);
-                    Icon = "coui://" + Host + "/Stairs.svg";
+                    Icon = "coui://" + Host + "/PathsEnhanced.png";
                 }
             }
 
@@ -48,6 +48,7 @@ namespace Automatic_Stairs
             updateSystem.UpdateBefore<StairCurveSystem, Game.Net.CompositionSelectSystem>(SystemUpdatePhase.Modification3);
             updateSystem.UpdateAfter<StairJunctionSystem, Game.Net.GeometrySystem>(SystemUpdatePhase.Modification4);
             updateSystem.UpdateAfter<StairRenderSystem, Game.Common.ModificationSystem>(SystemUpdatePhase.MainLoop);
+            updateSystem.UpdateBefore<PathFurnitureSystem, Game.Simulation.HumanMoveSystem>(SystemUpdatePhase.GameSimulation);
             updateSystem.UpdateBefore<StairClipSystem, Game.Simulation.TerrainSystem>(SystemUpdatePhase.ModificationEnd);
             updateSystem.UpdateAfter<StairClipCleanup, Game.Simulation.TerrainSystem>(SystemUpdatePhase.ModificationEnd);
             log.Info("Loading Stairs.");

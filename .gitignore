@@ -1,3 +1,10 @@
-/tests/
 /.vs/
 /.work/
+*.user
+*.suo
+/*-Test.zip
+
+# .NET and Cities II build output
+bin/
+obj/
+/Automatic Stairs/Library/

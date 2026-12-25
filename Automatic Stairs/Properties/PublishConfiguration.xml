@@ -1,46 +1,94 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Publish>
     <!-- Leave blank for the first upload. Use the assigned Paradox Mods ID for updates. -->
-    <ModId Value="" />
-    <DisplayName Value="Advanced Stairways" />
-    <ShortDescription Value="Draw walkable stairs and footbridges with the path tool. Drag either side to adjust the width, then customise the steps, handrails and supports." />
+    <ModId Value="172805" />
+    <!--Name of the mod to display to players-->
+    <DisplayName Value="Paths Enhanced" />
+    <!--Short description of the mod-->
+    <ShortDescription Value="Draw pedestrian paths, stairs and overpasses. Choose Auto, Stairs or Overpass/Path, then customise width, finishes, rails and supports." />
+    <!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+    <!--LongDescription Value="This is a long description" /-->
     <LongDescription>
-Give pedestrians a shortcut up a hillside, connect a street to an elevated promenade, or build a footbridge over a busy road.
+Build pedestrian routes that fit the ground, climb a slope as stairs, or cross roads and other obstacles on a raised deck.
 
-**Advanced Stairways** adds **Stairs** to the Pathways menu in Cities: Skylines II. Draw a route just as you would a pedestrian path. Sloped sections become steps and level sections form landings or bridge decks. Connect both ends to your pedestrian network and citizens can use the route.
+In Cities: Skylines II, **Paths Enhanced** adds a new button to the **Pathways** menu. Select **Paths Enhanced** and draw a pedestrian route with the path tool. Each section can be a smooth path, stepped stairs, or a continuous raised deck for an overpass or elevated path.
 
-## Build your first footbridge
+## Choose how the route is built
 
-1. Open **Pathways** and select **Stairs**.
-2. Start at a sidewalk or pedestrian path. Raise the elevation and draw the first flight.
-3. Keep the same elevation as you draw across the road. Leave enough clearance for traffic below.
-4. Lower the elevation and connect the second flight to the path on the other side.
+Hover over a placed section with the normal cursor to see its outline. Click to open the editor on the left and choose one of three modes.
 
-## Make it fit
+- **Auto** (the default) keeps paths that follow the ground smooth. Elevated sections become stairs at a grade of **3%** or more.
+- **Stairs** adds steps when the route changes height. Flat sections remain level paths.
+- **Overpass/Path** creates a continuous sloped deck without steps, for raised paths and footbridges.
 
-Click a placed staircase with the normal cursor to open the editor. Drag the **L** or **R** handle to move just that edge, or widen both sides together. You can adjust the walking width from **2 to 8 metres** in half-metre steps.
+Each section remembers its mode when you save your city. Modes keep the section's endpoints in place, so draw a route through the elevations you want and join it to your pedestrian network where needed.
 
-Try widening a station entrance on one side while keeping the other edge against a building. For a long bridge, choose a support design and set the spacing from **4 to 40 metres**, or place supports at the ends only.
+## Shape your route
 
-## Choose the details
+Drag the **L** or **R** handle to move one edge, or widen both sides together. Set the walkway width from **2 to 8 metres** in half-metre steps. For raised spans, choose a support design and spacing from **4 to 40 metres**, or place supports at the ends only.
 
-- Browse **160 finishes** with image previews. Pick separate finishes for the walking surface, handrails and supports.
-- Choose from **8 handrail options** and **6 support options**, including the choice to leave either off.
-- Use **Randomize** to try a new combination while keeping the width and position of your stairs.
-- Select **Revert** to undo the current edits or **Done** to keep them.
+## Customize the details
 
-## Connection tips
+- Search **160 finishes** by name or browse material previews. Choose separate finishes for the deck, handrails and supports.
+- Choose from **8 handrail options** and **6 support options**, including options to leave either off. Open overpass ends receive end rails when rails are enabled.
+- Add **Benches**, **Planters** or **Promenade** (a mix of both) to a level path with at least **4 metres of width and clear length**. Choose the furniture finish and density. Passing pedestrians can stop for a short rest on a free bench.
+- Place furniture along both sides or alternate between edges. From **6.5 metres wide**, choose **Middle** or **All three**. Set the middle row independently, alternate benches with planters, or pair benches back to back. Narrower sections use the sides until you widen them.
+- Choose **Even**, **Natural** or **Loose** spacing separately for furniture and lights. Use **Shuffle** to try another arrangement at the same density.
+- Choose **Modern**, **Lantern** or **Bollards** lighting. Set the colour, density and placement independently of furniture. Lights turn on at dusk.
+- Use **Copy design** and **Paste design** to reuse a style without changing the destination section's width or position.
+- Open **Randomize** and tick the parts you want to change. Unticked parts, width, position and stair mode stay the same.
+- **Select all connected paths** highlights connected Paths Enhanced sections for group editing. Change one setting, such as lighting, while keeping each section's other settings. Choose **Edit this section only** to return to the original section.
+- **Apply current design to all connected paths** copies the design to other connected Paths Enhanced sections. It keeps each section's width, position and mode. Ordinary paths can connect sections but keep their original appearance.
+- Choose **Revert** before leaving the editor to undo the current edits, including changes to connected sections. Choose **Done** to keep them.
 
-Snap directly to a path or sidewalk for the cleanest join. If a landing or railing looks uneven after widening, select the staircase and click **Fix paths** to recalculate the connections.
+## Connections
 
-Tight turns, steep terrain and crowded junctions can still leave small visual gaps. If a join looks wrong, a screenshot showing both ends of the stairs, the selected width and the order you drew the paths will help me reproduce it.
+Snap to a path or sidewalk for a clean join. Landings and railings update automatically when you widen a section. Tight turns, steep terrain and crowded junctions can still leave small visual gaps.
     </LongDescription>
-    <Thumbnail Value="Properties/Thumbnail.png" />
-    <Screenshot Value="Properties/Images/Snip1.png" />
-    <Screenshot Value="Properties/Images/Snip2.png" />
-    <Screenshot Value="Properties/Images/Snip3.png" />
+    <!--Thumbnail-->
+    <Thumbnail Value="Properties/Images/PathsEnhanced.jpeg" />
+    <!--Screenshot, can be set multiple times-->
+    <Screenshot Value="Properties/Images/PathEditor.png" />
+    <Screenshot Value="Properties/Images/HandrailsAndSupports.png" />
+    <Screenshot Value="Properties/Images/FinishPicker.png" />
+    <!--Tag, can be set multiple times-->
     <Tag Value="Code Mod" />
-    <ModVersion Value="1.0" />
+    <!--Link to the forum post where the mod can be discussed-->
+    <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/advanced-stairways.1955838" />
+    <!--Version of the mod-->
+    <ModVersion Value="1.3" />
+    <!--Recommended version of the base game to use the mod-->
     <GameVersion Value="1.7.*" />
-    <ChangeLog>Initial release of Advanced Stairways. Draw walkable staircases and footbridges, resize them after placement, and customise their finishes, railings and supports.</ChangeLog>
+    <!--Dependency for the mod, can be set multiple times-->
+    <Dependency Id="" />
+    <!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+    <RequiredDLC Value="" />
+    <!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+    <!--<ChangeLog Value="" />-->
+    <ChangeLog>
+## 1.3 — Connected editing, furniture and lighting
+
+### Edit one section or a whole route
+
+- The editor now opens on the left and follows the game's building and citizen panels. Hover over a section to see its outline, then click to edit.
+- **Select all connected paths** highlights the group and shows how many sections are selected. Change just the handrails, for example, and each section keeps its own surface and lighting.
+- **Apply current design to all connected paths** copies the whole design while preserving each section's width, position and mode. **Revert** restores the original designs before you leave the editor.
+- **Randomize** now lets you tick surface, handrails, supports, furniture and lighting separately. Click **Randomize selected** as often as you like without leaving the checklist. Selected sections share the same random choices. Unticked parts stay as they were.
+
+### Furniture and lighting
+
+- Add benches, planters or an alternating **Promenade** layout. Pedestrians can sit on free benches.
+- On paths at least 6.5 m wide, mix a middle row with furniture along both edges. Try central planters with benches on the sides, or place benches back to back in the middle.
+- Choose furniture finishes and set the style, colour and placement of lights. Lights come on at dusk.
+- Adjust furniture and lighting density independently. Choose **Even**, **Natural** or **Loose** spacing and use **Shuffle** to try another arrangement.
+
+### Placement and selection fixes
+
+- **Auto** keeps paths smooth when they follow uneven ground.
+- Fixed cases where long stair runs or straight extensions after stairs showed **Invalid shape**.
+- Improved railing alignment around bends and multi-way junctions on raised paths.
+- Fixed a case where hidden hillside terrain blocked clicks on visible stairs.
+    </ChangeLog>
+    <!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
+    <ExternalLink Type="github" Url="https://github.com/danielNZ27/Advanced-Stairways" />
 </Publish>

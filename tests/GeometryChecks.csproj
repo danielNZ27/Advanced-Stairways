@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Automatic Stairs/Geometry/*.cs" LinkBase="Geometry" />
+    <Compile Include="../Automatic Stairs/Components/*.cs" LinkBase="Components" />
+    <Reference Include="Colossal.Core" HintPath="$(CSII_MANAGEDPATH)\Colossal.Core.dll" />
+    <Reference Include="Game" HintPath="$(CSII_MANAGEDPATH)\Game.dll" />
+    <Reference Include="Unity.Entities" HintPath="$(CSII_MANAGEDPATH)\Unity.Entities.dll" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(CSII_MANAGEDPATH)\UnityEngine.CoreModule.dll" />
+    <Reference Include="Unity.Collections" HintPath="$(CSII_MANAGEDPATH)\Unity.Collections.dll" />
+    <Reference Include="Unity.Mathematics" HintPath="$(CSII_MANAGEDPATH)\Unity.Mathematics.dll" />
+    <Reference Include="Colossal.Mathematics" HintPath="$(CSII_MANAGEDPATH)\Colossal.Mathematics.dll" />
+  </ItemGroup>
+</Project>
